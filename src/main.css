@@ -1,0 +1,13 @@
+/* Reset і базові стилі дає кіт (style.css), тож preflight Tailwind тут не підключаємо:
+   удруге він перебив би шрифт і фон кіта. */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import '@kite-post/ui/theme.css';
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+/* Неявна колонка grid інакше росте під найширший вміст і вилазить за край на 320px. */
+@layer base {
+  .grid {
+    grid-auto-columns: minmax(0, 1fr);
+  }
+}

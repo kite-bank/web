@@ -1,0 +1,4 @@
+# Скрипти встановлення дозволено лише цим пакетам.
+allowBuilds:
+  esbuild: true
+  msw: true
